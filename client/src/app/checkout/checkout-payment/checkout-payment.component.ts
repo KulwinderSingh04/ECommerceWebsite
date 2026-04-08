@@ -68,7 +68,7 @@ export class CheckoutPaymentComponent implements AfterViewChecked, OnDestroy {
 
     try {
       const stripe = await loadStripe(
-        'pk_test_51TJrmm1wMAAIDuzVy6ea3AMQxpsSf2MMQg0E9V707ols1kC65ZPKVwXclxyWPLbDcqmOEatjlaRzyMDFsRTuioGa00OJmSjoLq'
+        'your publisher key'
       );
 
       if (!stripe) {
