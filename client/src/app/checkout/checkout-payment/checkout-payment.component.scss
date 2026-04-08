@@ -1,0 +1,14 @@
+.stripe-box {
+  height: 58px;
+  display: flex;
+  align-items: center;
+  padding-top: 18px;
+  cursor: text;
+  position: relative;
+  z-index: 2;
+}
+
+.form-floating > label {
+  pointer-events: none;
+  z-index: 1;
+}
